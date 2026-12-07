@@ -1,0 +1,20 @@
+# Large dataset folders (too big for GitHub)
+Code/asl_alphabet_dataset/
+Code/train_images/
+Code/val_images/
+Code/test_images/
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS
+.DS_Store
+Thumbs.db
